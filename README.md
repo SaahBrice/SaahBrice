@@ -5,10 +5,11 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/saah-brice-1914181b8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:saahbrice98@gmail.com"><img src="https://img.shields.io/badge/Email-1C2430?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="tel:+393505216546"><img src="https://img.shields.io/badge/Phone-%2B39_350_521_6546-0B8A5E?style=for-the-badge&labelColor=1C2430" alt="Phone +39 350 521 6546"></a>
   <a href="https://saahbrice.github.io"><img src="https://img.shields.io/badge/Website-0B8A5E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 </p>
 
-Electronic engineering graduate specializing in **embedded firmware development**, **digital signal processing**, and **computational optimization for low-power systems**. Hands-on R&D experience developing and validating C/C++ firmware on **Nordic and STM32 microcontrollers**, with applications in sensor-based measurement systems and autonomous robotics. Proficient in Python, hardware debugging, and algorithm performance optimization, with additional experience in PCB design and electronic hardware testing.
+Electronic engineering graduate specializing in **embedded firmware development**, **digital signal processing**, and **computational optimization for low-power systems**. Hands-on R&D experience developing and validating C/C++ firmware on **multiple microcontroller platforms (Nordic, STM32, ESP32)**, with applications in sensor-based measurement systems and autonomous robotics. Proficient in Python, hardware debugging, and algorithm performance optimization, with additional experience in PCB design and electronic hardware testing.
 
 <a href="https://saahbrice.github.io/protocol-world/"><img src="preview.svg" alt="Protocol World: sensors, microcontrollers, gateways and the cloud, with signals moving on every link" width="100%"></a>
 
@@ -18,15 +19,16 @@ Electronic engineering graduate specializing in **embedded firmware development*
 
 ### Professional experience
 
-**Embedded System Engineer Intern (Low Power Devices / R&D)** · M31 Srl  
+**Embedded System Engineer (Low Power Devices / R&D)** · M31 Srl  
 <sub>07/2026 – Present · Padova, Italy</sub>
-- Contribute to R&D of the firmware of a bicycle power meter, focusing on the numerical/algebraic simplification of algorithms using C/C++ on Nordic nRF54L15 MCU, supported by Python-based simulations and validation.
+- Contribute to R&D of the firmware of a bicycle power meter, focusing on the numerical/algebraic simplification of algorithms using C/C++ and Zephyr RTOS on Nordic nRF54L15 MCU, supported by Python-based simulations and validation.
 - Profile and optimize computation time using hardware cycle counters, reducing per-sample computation time from **8 µs to 1 µs (87.5%)** and **80% savings** in active computation time, inspecting with test bench equipment.
 
 **Firmware Development Intern (R&D)** · STIGA S.p.A.  
 <sub>07/2025 – 02/2026 · Castelfranco Veneto, Italy</sub>
 - Designed and optimized embedded C++ algorithms for autonomous robotic lawn mowers, focusing on pathfinding, route planning, and navigation.
 - Developed and enhanced obstacle avoidance and recovery algorithms, leveraging Clipper-based geometric processing of lawn boundaries, obstacle regions, and no-go zones to improve navigation reliability and safety.
+- Developed custom UART communication between the ESP and STM32 microcontrollers, running on FreeRTOS.
 - Debugged and validated firmware on STM32 microcontrollers using FreeRTOS, Python-based simulations, runtime log analysis, and real-world robotic testing; built firmware through a Jenkins-based CI/CD pipeline.
 
 **Electronics Assembly & Rework Technician** · HNC Electric Cameroon  
@@ -92,4 +94,4 @@ Recognized for the design and implementation of a solar-powered IoT-based smart 
 
 ---
 
-<p align="center">Open to embedded and firmware roles in Italy and the EU. Let's connect on <a href="https://www.linkedin.com/in/saah-brice-1914181b8">LinkedIn</a> or by <a href="mailto:saahbrice98@gmail.com">email</a>.</p>
+<p align="center">Open to embedded and firmware roles in Italy and the EU. Let's connect on <a href="https://www.linkedin.com/in/saah-brice-1914181b8">LinkedIn</a>, by <a href="mailto:saahbrice98@gmail.com">email</a> or at <a href="tel:+393505216546">+39 350 521 6546</a>.</p>
