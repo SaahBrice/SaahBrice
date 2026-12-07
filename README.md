@@ -23,6 +23,7 @@ Electronic engineering graduate specializing in **embedded firmware development*
 <sub>07/2026 – Present · Padova, Italy</sub>
 - Contribute to R&D of the firmware of a bicycle power meter, focusing on the numerical/algebraic simplification of algorithms using C/C++ and Zephyr RTOS on Nordic nRF54L15 MCU, supported by Python-based simulations and validation.
 - Profile and optimize computation time using hardware cycle counters, reducing per-sample computation time from **8 µs to 1 µs (87.5%)** and **80% savings** in active computation time, inspecting with test bench equipment.
+- [View the system](https://saahbrice.github.io/projects/m31.html)
 
 **Firmware Development Intern (R&D)** · STIGA S.p.A.  
 <sub>07/2025 – 02/2026 · Castelfranco Veneto, Italy</sub>
@@ -30,6 +31,7 @@ Electronic engineering graduate specializing in **embedded firmware development*
 - Developed and enhanced obstacle avoidance and recovery algorithms, leveraging Clipper-based geometric processing of lawn boundaries, obstacle regions, and no-go zones to improve navigation reliability and safety.
 - Developed custom UART communication between the ESP and STM32 microcontrollers, running on FreeRTOS.
 - Debugged and validated firmware on STM32 microcontrollers using FreeRTOS, Python-based simulations, runtime log analysis, and real-world robotic testing; built firmware through a Jenkins-based CI/CD pipeline.
+- [View the system](https://saahbrice.github.io/projects/stiga.html)
 
 **Electronics Assembly & Rework Technician** · HNC Electric Cameroon  
 <sub>09/2021 – 08/2023 · Douala, Cameroon</sub>
@@ -86,7 +88,7 @@ Developed a mathematical optimization solution using Google OR-Tools and the SCI
 Ranked among the top five for developing a computational pipeline integrating biomedical datasets to identify potential drug repurposing candidates, with findings cross-referenced against clinical trial databases.
 
 **Challenge Physique Expérimentale Afrique** · Association pour la Promotion Scientifique de l'Afrique · <sub>06/08/2021</sub>  
-Recognized for the design and implementation of a solar-powered IoT-based smart waste management system.
+Recognized for the design and implementation of a solar-powered IoT-based smart waste management system. [View the system](https://saahbrice.github.io/projects/waste.html)
 
 ### Languages
 
