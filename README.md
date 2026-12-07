@@ -11,7 +11,7 @@
 
 Electronic engineering graduate specializing in **embedded firmware development**, **digital signal processing**, and **computational optimization for low-power systems**. Hands-on R&D experience developing and validating C/C++ firmware on **multiple microcontroller platforms (Nordic, STM32, ESP32)**, with applications in sensor-based measurement systems and autonomous robotics. Proficient in Python, hardware debugging, and algorithm performance optimization, with additional experience in PCB design and electronic hardware testing.
 
-<a href="https://saahbrice.github.io/protocol-world/"><img src="preview.svg" alt="Protocol World: sensors, microcontrollers, gateways and the cloud, with signals moving on every link" width="100%"></a>
+<a href="https://saahbrice.github.io/protocol-world/"><img src="preview.svg" alt="I Think in Systems: sensors, microcontrollers, gateways and the cloud, with signals moving on every link" width="100%"></a>
 
 <p align="center"><b><a href="https://saahbrice.github.io/protocol-world/">Try this visualizer</a></b> (<a href="https://github.com/SaahBrice/protocol-world">code</a>)</p>
 
@@ -77,7 +77,7 @@ Thesis: *Design and implementation of a solar powered IoT based smart waste mana
 
 ### Projects
 
-**[Protocol World](https://saahbrice.github.io/protocol-world/)** · interactive visualizer of embedded and IoT communication protocols: I²C, SPI and UART on the wires, BLE, Wi-Fi, LoRa, MQTT and HTTP as packets, from sensor to cloud. ([code](https://github.com/SaahBrice/protocol-world))
+**[I Think in Systems](https://saahbrice.github.io/protocol-world/)** · interactive visualizer of embedded and IoT communication protocols: I²C, SPI and UART on the wires, BLE, Wi-Fi, LoRa, MQTT and HTTP as packets, from sensor to cloud. ([code](https://github.com/SaahBrice/protocol-world))
 
 **GreenEdge Competition Project** · <sub>04/2024 – 07/2024</sub>  
 Developed a mathematical optimization solution using Google OR-Tools and the SCIP solver to minimize energy consumption in communication networks while accounting for network performance constraints.
